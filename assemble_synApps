@@ -49,53 +49,53 @@ if ($HELP)
 
 if ($releasefile eq "default")
 {
-	$modules{'ALIVE'} = 'R1-4-1';
-	$modules{'ALLENBRADLEY'} = '2.3';
-	$modules{'AREA_DETECTOR'} = 'R3-12-1';
-	$modules{'AREA_DETECTOR_SUBMODULES'} = ''; # Space-separated list of extra submodules to check out
+	#$modules{'ALIVE'} = 'R1-4-1';
+	#$modules{'ALLENBRADLEY'} = '2.3';
+	#$modules{'AREA_DETECTOR'} = 'R3-12-1';
+	#$modules{'AREA_DETECTOR_SUBMODULES'} = ''; # Space-separated list of extra submodules to check out
 	$modules{'ASYN'} = 'R4-44-2';
 	$modules{'AUTOSAVE'} = 'R5-11';
 	$modules{'BUSY'} = 'R1-7-4';
-	$modules{'CALC'} = 'R3-7-5';
-	$modules{'CAMAC'} = 'R2-7-5';
-	$modules{'CAPUTRECORDER'} = 'R1-7-6';
-	$modules{'DAC128V'} = 'R2-10-1';
-	#$modules{'DANTE'} = 'master';
-	$modules{'DELAYGEN'} = 'R1-2-4';
-	$modules{'DXP'} = 'R6-1';
-	$modules{'DXPSITORO'} = 'R1-3';
+	#$modules{'CALC'} = 'R3-7-5';
+	#$modules{'CAMAC'} = 'R2-7-5';
+	#$modules{'CAPUTRECORDER'} = 'R1-7-6';
+	#$modules{'DAC128V'} = 'R2-10-1';
+	##$modules{'DANTE'} = 'master';
+	#$modules{'DELAYGEN'} = 'R1-2-4';
+	#$modules{'DXP'} = 'R6-1';
+	#$modules{'DXPSITORO'} = 'R1-3';
 	$modules{'DEVIOCSTATS'} = '3.1.16';
-	$modules{'ETHERIP'} = 'ether_ip-3-3';
-	$modules{'GALIL'} = 'V3-5';
-	$modules{'IP'} = 'R2-22';
+	#$modules{'ETHERIP'} = 'ether_ip-3-3';
+	#$modules{'GALIL'} = 'V3-5';
+	#$modules{'IP'} = 'R2-22';
 	$modules{'IPAC'} = '2.16';
-	$modules{'IP330'} = 'R2-10';
-	$modules{'IPUNIDIG'} = 'R2-12';
-	$modules{'LABJACK'} = 'R3-0';
-	$modules{'LOVE'} = 'R3-2-9';
+	#$modules{'IP330'} = 'R2-10';
+	#$modules{'IPUNIDIG'} = 'R2-12';
+	#$modules{'LABJACK'} = 'R3-0';
+	#$modules{'LOVE'} = 'R3-2-9';
 	$modules{'LUA'} = 'R3-1';
-	$modules{'MCA'} = 'R7-10';
-	$modules{'MEASCOMP'} = 'R4-2';
-	$modules{'ULDAQ'} = '1.2.1';
+	#$modules{'MCA'} = 'R7-10';
+	#$modules{'MEASCOMP'} = 'R4-2';
+	#$modules{'ULDAQ'} = '1.2.1';
 	$modules{'MODBUS'} = 'R3-3';
 	$modules{'MOTOR'} = 'R7-3-1';
-	#$modules{'MCOREUTILS'} = '1.2.2';
-	#$modules{'OPCUA'} = 'v0.9.3';
-	#$modules{'UASDK'} = '/path/to/sdk';
-	$modules{'OPTICS'} = 'R2-14';
-	$modules{'QUADEM'} = 'R9-5';
+	##$modules{'MCOREUTILS'} = '1.2.2';
+	##$modules{'OPCUA'} = 'v0.9.3';
+	##$modules{'UASDK'} = '/path/to/sdk';
+	#$modules{'OPTICS'} = 'R2-14';
+	#$modules{'QUADEM'} = 'R9-5';
 	$modules{'SNCSEQ'} = 'R2-2-9';
-	$modules{'SOFTGLUE'} = 'R2-8-4';
-	$modules{'SOFTGLUEZYNQ'} = 'R2-0-5';
-	$modules{'SSCAN'} = 'R2-11-6';
-	$modules{'SCALER'} = '4.1';
-	$modules{'STD'} = 'R3-6-4';
-	$modules{'STREAM'} = '2.8.24';
-	$modules{'VAC'} = 'R1-9-2';
-	$modules{'VME'} = 'R2-9-5';
-	$modules{'YOKOGAWA_DAS'} = 'R2-0-2';
-	$modules{'XSPRESS3'} = '3.2.8';
-	$modules{'XXX'} = 'R6-3';
+	#$modules{'SOFTGLUE'} = 'R2-8-4';
+	#$modules{'SOFTGLUEZYNQ'} = 'R2-0-5';
+	#$modules{'SSCAN'} = 'R2-11-6';
+	#$modules{'SCALER'} = '4.1';
+	#$modules{'STD'} = 'R3-6-4';
+	#$modules{'STREAM'} = '2.8.24';
+	#$modules{'VAC'} = 'R1-9-2';
+	#$modules{'VME'} = 'R2-9-5';
+	#$modules{'YOKOGAWA_DAS'} = 'R2-0-2';
+	#$modules{'XSPRESS3'} = '3.2.8';
+	#$modules{'XXX'} = 'R6-3';
 }
 elsif (-e $releasefile)
 {
@@ -247,48 +247,48 @@ sub add_line {
 #################################
 
 my %module_info = ();
-$module_info{ALIVE}         = {group => "epics-modules",         repo => "alive"};
-$module_info{AREA_DETECTOR} = {group => "areaDetector",          repo => "areaDetector"};
+#$module_info{ALIVE}         = {group => "epics-modules",         repo => "alive"};
+#$module_info{AREA_DETECTOR} = {group => "areaDetector",          repo => "areaDetector"};
 $module_info{ASYN}          = {group => "epics-modules",         repo => "asyn"};
 $module_info{AUTOSAVE}      = {group => "epics-modules",         repo => "autosave"};
 $module_info{BUSY}          = {group => "epics-modules",         repo => "busy"};
-$module_info{CALC}          = {group => "epics-modules",         repo => "calc"};
-$module_info{CAMAC}         = {group => "epics-modules",         repo => "camac"};
-$module_info{CAPUTRECORDER} = {group => "epics-modules",         repo => "caputRecorder"};
-$module_info{DAC128V}       = {group => "epics-modules",         repo => "dac128V"};
-$module_info{DANTE}         = {group => "epics-modules",         repo => "Dante"};
-$module_info{DELAYGEN}      = {group => "epics-modules",         repo => "delaygen"};
-$module_info{DXP}           = {group => "epics-modules",         repo => "dxp"};
-$module_info{DXPSITORO}     = {group => "epics-modules",         repo => "dxpSITORO"};
-$module_info{DEVIOCSTATS}   = {group => "epics-modules",         repo => "iocStats"};
-$module_info{ETHERIP}       = {group => "epics-modules",         repo => "ether_ip"};
-$module_info{GALIL}         = {group => "motorapp",              repo => "Galil-3-0"};
-$module_info{IP}            = {group => "epics-modules",         repo => "ip"};
+#$module_info{CALC}          = {group => "epics-modules",         repo => "calc"};
+#$module_info{CAMAC}         = {group => "epics-modules",         repo => "camac"};
+#$module_info{CAPUTRECORDER} = {group => "epics-modules",         repo => "caputRecorder"};
+#$module_info{DAC128V}       = {group => "epics-modules",         repo => "dac128V"};
+#$module_info{DANTE}         = {group => "epics-modules",         repo => "Dante"};
+#$module_info{DELAYGEN}      = {group => "epics-modules",         repo => "delaygen"};
+#$module_info{DXP}           = {group => "epics-modules",         repo => "dxp"};
+#$module_info{DXPSITORO}     = {group => "epics-modules",         repo => "dxpSITORO"};
+#$module_info{DEVIOCSTATS}   = {group => "epics-modules",         repo => "iocStats"};
+#$module_info{ETHERIP}       = {group => "epics-modules",         repo => "ether_ip"};
+#$module_info{GALIL}         = {group => "motorapp",              repo => "Galil-3-0"};
+#$module_info{IP}            = {group => "epics-modules",         repo => "ip"};
 $module_info{IPAC}          = {group => "epics-modules",         repo => "ipac"};
-$module_info{IP330}         = {group => "epics-modules",         repo => "ip330"};
-$module_info{IPUNIDIG}      = {group => "epics-modules",         repo => "ipUnidig"};
-$module_info{LABJACK}       = {group => "epics-modules",         repo => "LabJack"};
-$module_info{LOVE}          = {group => "epics-modules",         repo => "love"};
+#$module_info{IP330}         = {group => "epics-modules",         repo => "ip330"};
+#$module_info{IPUNIDIG}      = {group => "epics-modules",         repo => "ipUnidig"};
+#$module_info{LABJACK}       = {group => "epics-modules",         repo => "LabJack"};
+#$module_info{LOVE}          = {group => "epics-modules",         repo => "love"};
 $module_info{LUA}           = {group => "epics-modules",         repo => "lua"};
-$module_info{MCA}           = {group => "epics-modules",         repo => "mca"};
-$module_info{MEASCOMP}      = {group => "epics-modules",         repo => "measComp"};
+#$module_info{MCA}           = {group => "epics-modules",         repo => "mca"};
+#$module_info{MEASCOMP}      = {group => "epics-modules",         repo => "measComp"};
 $module_info{MODBUS}        = {group => "epics-modules",         repo => "modbus"};
 $module_info{MOTOR}         = {group => "epics-modules",         repo => "motor"};
-$module_info{MCOREUTILS}    = {group => "epics-modules",         repo => "MCoreUtils"};
-$module_info{OPTICS}        = {group => "epics-modules",         repo => "optics"};
-$module_info{QUADEM}        = {group => "epics-modules",         repo => "quadEM"};
-$module_info{SCALER}        = {group => "epics-modules",         repo => "scaler"};
+#$module_info{MCOREUTILS}    = {group => "epics-modules",         repo => "MCoreUtils"};
+#$module_info{OPTICS}        = {group => "epics-modules",         repo => "optics"};
+#$module_info{QUADEM}        = {group => "epics-modules",         repo => "quadEM"};
+#$module_info{SCALER}        = {group => "epics-modules",         repo => "scaler"};
 $module_info{SNCSEQ}        = {group => "mdavidsaver",           repo => "sequencer-mirror"};
-$module_info{SOFTGLUE}      = {group => "epics-modules",         repo => "softGlue"};
-$module_info{SOFTGLUEZYNQ}  = {group => "epics-modules",         repo => "softGlueZynq"};
-$module_info{SSCAN}         = {group => "epics-modules",         repo => "sscan"};
-$module_info{STD}           = {group => "epics-modules",         repo => "std"};
-$module_info{STREAM}        = {group => "paulscherrerinstitute", repo => "StreamDevice"};
-$module_info{VAC}           = {group => "epics-modules",         repo => "vac"};
-$module_info{VME}           = {group => "epics-modules",         repo => "vme"};
-$module_info{XSPRESS3}      = {group => "epics-modules",         repo => "xspress3"};
-$module_info{YOKOGAWA_DAS}  = {group => "epics-modules",         repo => "Yokogawa_DAS"};
-$module_info{XXX}           = {group => "epics-modules",         repo => "xxx"};
+#$module_info{SOFTGLUE}      = {group => "epics-modules",         repo => "softGlue"};
+#$module_info{SOFTGLUEZYNQ}  = {group => "epics-modules",         repo => "softGlueZynq"};
+#$module_info{SSCAN}         = {group => "epics-modules",         repo => "sscan"};
+#$module_info{STD}           = {group => "epics-modules",         repo => "std"};
+#$module_info{STREAM}        = {group => "paulscherrerinstitute", repo => "StreamDevice"};
+#$module_info{VAC}           = {group => "epics-modules",         repo => "vac"};
+#$module_info{VME}           = {group => "epics-modules",         repo => "vme"};
+#$module_info{XSPRESS3}      = {group => "epics-modules",         repo => "xspress3"};
+#$module_info{YOKOGAWA_DAS}  = {group => "epics-modules",         repo => "Yokogawa_DAS"};
+#$module_info{XXX}           = {group => "epics-modules",         repo => "xxx"};
 
 
 
@@ -628,14 +628,58 @@ if (exists($modules{MCA}))
 if (exists($modules{MOTOR}))
 {
 	chdir "motor-$modules{MOTOR}";
-	`git submodule init`;
-	`git submodule update`;
-	
+	# Only clone motorZynq into modules/motorZynq at tag R1-0, do not pull any other submodules
+	my $motorZynqPath = "modules/motorZynq";
+	unless (-d "modules") {
+		die "Expected 'modules' directory to exist in motor-$modules{MOTOR}, but it does not.";
+	}
+	# Remove any existing submodules except motorZynq
+	my @existing_submods = glob("modules/*");
+	foreach my $submod (@existing_submods) {
+		next if $submod =~ /motorZynq$/;
+		if (-d $submod) {
+			system("rm -rf $submod");
+		}
+	}
+	if (! -d $motorZynqPath) {
+		system("git clone -q https://github.com/solofrain/motorZynq.git $motorZynqPath");
+		chdir $motorZynqPath;
+		system("git checkout -q R1-0");
+		chdir "../..";
+	}
+	# Comment out all SUBMODULES += motorxxx lines in Makefile
+	my $makefile = 'modules/Makefile';
+	my @makefile_lines;
+	open(my $mf, '<', $makefile);
+	my @makefile_raw = <$mf>;
+	my $first_submod = -1;
+	my $last_submod = -1;
+	for (my $i = 0; $i < @makefile_raw; $i++) {
+		if ($makefile_raw[$i] =~ /^SUBMODULES \+= /) {
+			$first_submod = $i if $first_submod == -1;
+			$last_submod = $i;
+		}
+	}
+	for (my $i = 0; $i < @makefile_raw; $i++) {
+		if ($first_submod != -1 && $last_submod != -1 && $i >= $first_submod && $i <= $last_submod) {
+			$makefile_raw[$i] = "#" . $makefile_raw[$i] unless $makefile_raw[$i] =~ /^#/;
+		}
+	}
+	@makefile_raw = grep { !/^SUBMODULES \+= motorZynq/ } @makefile_raw;
+	@makefile_lines = @makefile_raw;
+	if ($last_submod != -1) {
+		splice(@makefile_lines, $last_submod+1, 0, "SUBMODULES += motorZynq\n");
+	} else {
+		push @makefile_lines, "SUBMODULES += motorZynq\n";
+	}
+	close($mf);
+	open(my $mf_out, '>', $makefile);
+	print $mf_out @makefile_lines;
+	close($mf_out);
 	if (exists($modules{LUA}))
 	{
 		do_substitution("#!LUA=", "LUA=", "configure/RELEASE");
 	}
-	
 	chdir "..";
 }
 
